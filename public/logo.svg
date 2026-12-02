@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">أكاديمية بيرفكت</title>
+  <desc id="logoDesc">شعار نصي مؤقت يتضمن علامة قبعة تخرج باللون الذهبي واسم بيرفكت باللون الكحلي</desc>
+
+  <rect x="232" y="18" width="64" height="64" rx="16" fill="#0B1F3A" />
+  <rect x="236" y="22" width="56" height="56" rx="12" fill="none" stroke="#C9A24B" stroke-opacity="0.35" />
+
+  <path d="M264 34.5 281 42l-17 7.5L247 42Z" fill="#C9A24B" />
+  <path d="M252.5 46.5v8.8c0 4.8 5.2 8.2 11.5 8.2s11.5-3.4 11.5-8.2v-8.8L264 52Z" fill="#E3C87F" />
+  <path d="M281 43.5v10.2" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="281" cy="56.5" r="2" fill="#C9A24B" />
+
+  <text x="218" y="57" text-anchor="end" direction="rtl" unicode-bidi="embed" font-family="Tajawal, Cairo, 'Segoe UI', Tahoma, sans-serif" font-size="42" font-weight="800" fill="#0B1F3A">بيرفكت</text>
+  <text x="218" y="78" text-anchor="end" direction="rtl" unicode-bidi="embed" font-family="Tajawal, Cairo, 'Segoe UI', Tahoma, sans-serif" font-size="13" font-weight="600" letter-spacing="0" fill="#8C6C2A">أكاديمية متابعة وتأسيس</text>
+  <circle cx="228" cy="53" r="3" fill="#C9A24B" />
+</svg>

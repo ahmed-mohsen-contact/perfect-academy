@@ -1,0 +1,29 @@
+{
+  "name": "perfect-academy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "منصة أكاديمية بيرفكت — متابعة وتأسيس جميع المواد | الموقع التعريفي والمدونة",
+  "scripts": {
+    "dev": "vite-react-ssg dev",
+    "build": "vite-react-ssg build && node scripts/generate-static.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/tajawal": "^5.3.0",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.86.0",
+    "marked": "^18.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6",
+    "vite-react-ssg": "^0.9.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19",
+    "vite": "^6.4.1"
+  }
+}
